@@ -1,0 +1,61 @@
+{
+  "name": "@kne/webhook-sdk",
+  "version": "1.0.0",
+  "description": "Webhook JS/TS SDK：管理 API、发送 API、Standard Webhooks 验签与类型化客户端",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "browser": "./index.js",
+      "require": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "browser": "./index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "init": "husky",
+    "build:md": "npx @kne/md-doc",
+    "start:md": "npx @kne/md-doc --watch",
+    "prettier": "prettier --config .prettierrc --write '{libs/**/*,index,test/**/*}.{js,jsx,ts,tsx,json,css,scss}'",
+    "lint-staged": "npx lint-staged",
+    "test": "mocha --exit 'test/**/*.test.js'"
+  },
+  "lint-staged": {
+    "{libs/**/*,index,test/**/*}.{js,jsx,ts,tsx,json,css,scss}": [
+      "prettier --config .prettierrc --write",
+      "git add"
+    ]
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "libs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kne-union/webhook-sdk.git"
+  },
+  "keywords": [
+    "webhook",
+    "standard-webhooks",
+    "sdk",
+    "signature"
+  ],
+  "author": "linzp",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kne-union/webhook-sdk/issues"
+  },
+  "homepage": "https://github.com/kne-union/webhook-sdk#readme",
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "esbuild": "^0.25.0",
+    "husky": "^9.0.11",
+    "mocha": "^11.7.5",
+    "prettier": "^3.2.5"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "@kne/webhook-sdk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Webhook JS/TS SDK：管理 API、发送 API、Standard Webhooks 验签与类型化客户端",
   "main": "index.js",
   "types": "index.d.ts",
@@ -9,6 +9,7 @@
       "types": "./index.d.ts",
       "browser": "./index.js",
       "require": "./index.js",
+      "import": "./index.js",
       "default": "./index.js"
     }
   },
